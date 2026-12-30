@@ -5,237 +5,287 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - {name: 🇺🇸 美国 | USA, server: 173.232.182.53, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 🇮🇹 意大利 | ITA, server: 185.164.175.6, port: 11371, alpn: [""], alterId: "0", cipher: auto, network: tcp, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 🇺🇸 美国 | USA 2, server: 173.232.182.44, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 🇨🇦 加拿大 | CAN, server: 178.93.212.215, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 🇧🇪 比利时 | BEL, server: 82.152.192.45, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 🇳🇱 荷兰 | NLD, server: 82.23.165.71, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 🇩🇪 德国 | DEU, server: 151.242.31.134, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 🇨🇭 瑞士 | CHE, server: 178.83.209.132, port: 11371, alpn: [""], alterId: "0", cipher: auto, network: tcp, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 🇺🇸 美国 | USA 3, server: 40.27.216.35, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 🇩🇪 德国 | DEU 2, server: 151.242.31.141, port: 11371, alpn: [""], alterId: "0", cipher: auto, network: tcp, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 🇩🇪 德国 | DEU 3, server: 151.242.31.87, port: 11371, alpn: [""], alterId: "0", cipher: auto, network: tcp, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 英国(TG:@tccjd), server: 82.110.60.105, port: 11371, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 乌克兰(TG:@tccjd), server: 178.92.58.26, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 英国(TG:@tccjd) 2, server: 82.152.192.225, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 英国(TG:@tccjd) 3, server: 87.83.1.8, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 美国(TG:@tccjd), server: 193.151.160.15, port: 11371, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 美国(TG:@tccjd) 2, server: 64.204.147.197, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 罗马尼亚(TG:@tccjd), server: 172.111.130.15, port: 11371, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 丹麦(TG:@tccjd), server: 158.173.6.208, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 美国(TG:@tccjd) 3, server: 40.27.216.51, port: 11371, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: (TG:@tccjd) 英国, server: 82.152.192.225, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: (TG:@tccjd) 乌克兰, server: 178.92.58.26, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: (TG:@tccjd) 英国 2, server: 82.110.60.105, port: 11371, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: (TG:@tccjd) 捷克共和国, server: 193.151.160.15, port: 11371, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: (TG:@tccjd)伊朗, server: 151.247.88.89, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: (TG:@tccjd) 美国, server: 40.27.216.44, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: (TG:@tccjd) 英国 3, server: 87.83.1.8, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: (TG:@tccjd) 美国 2, server: 64.204.147.197, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: (TG:@tccjd)美国, server: 40.27.216.51, port: 11371, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: (TG:@tccjd) 美国 3, server: 64.204.147.197, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: (TG:@tccjd) 罗马尼亚, server: 172.111.130.15, port: 11371, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: (TG:@tccjd) 伊朗, server: 151.242.20.33, port: 11371, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
-  - {name: 🇺🇸 美国 | USA 4, server: 172.67.187.219, port: 2052, encryption: none, network: ws, type: vless, udp: true, uuid: 96ad8fa3-d944-46f9-a401-b29704b11cdd, ws-opts: {headers: {Host: edge-7d0dddd1f3c73dd64302e7bc.edge-be18ab2c313f483a221c.workers.dev, User-Agent: "Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132 Safari/537.36"}, path: /vless}, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 🇩🇪 德国 | DEU 4, server: 91.107.251.238, port: 443, alpn: [h2, http/1.1], client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, servername: 24c-48cf-8-de-d.vitaminp.ir, tls: true, type: vless, udp: true, uuid: 109fe686-024c-48cf-8f74-6a8e938a0464, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 🇩🇪 德国 | DEU 5, server: 187.55.160.223, port: 443, alpn: [h2], client-fingerprint: qq, encryption: none, grpc-opts: {grpc-service-name: ""}, network: grpc, servername: thistle-reach.cdn.cachefleet.com, tls: true, type: vless, udp: true, uuid: 28e7f072-ea37-4f8b-b37a-73c5b5808b84, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 🇺🇸 美国 | USA 5, server: 104.21.89.181, port: 2052, encryption: none, network: ws, type: vless, udp: true, uuid: 96ad8fa3-d944-46f9-a401-b29704b11cdd, ws-opts: {headers: {Host: edge-3ff4d7fe2bbe528984d2a38e.edge-dd11deb095b0e3cc54c7.workers.dev, User-Agent: "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/45.0.2454.101 Safari/537.36"}, path: /vless}, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 🇺🇸 美国 | USA 6, server: 172.66.140.62, port: 2052, encryption: none, network: ws, type: vless, udp: true, uuid: 96ad8fa3-d944-46f9-a401-b29704b11cdd, ws-opts: {headers: {Host: edge-185c9676a8cf3e17f0d66b71.baoard-9cdeea7ec3bd932d0653.workers.dev, User-Agent: "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.86 Safari/537.36"}, path: /vless}, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 🇨🇦 加拿大 | CAN 2, server: 178.93.212.133, port: 52014, client-fingerprint: random, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5"}, servername: cloudflare.com, tls: true, type: vless, udp: true, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 🇫🇷 法国 | FRA, server: 138.124.78.116, port: 8444, client-fingerprint: firefox, encryption: none, grpc-opts: {grpc-service-name: ""}, network: grpc, reality-opts: {public-key: 00OTJZ6FoqHVoluWjZHLDrD_BOcV-RVJd_KWfW98lmo, short-id: "d49c146bda2b5eb1"}, servername: ger.crovani.com, tls: true, type: vless, udp: true, uuid: 64408419-5547-4e86-a5f9-0a7348e7ca79, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 🇩🇪 德国 | DEU 6, server: 144.31.7.224, port: 443, client-fingerprint: edge, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg, short-id: "4ea7e74904da4c0f"}, servername: fin5.starmy.store, tls: true, type: vless, udp: true, uuid: 9e5ca0ff-2d8d-139b-9e4f-c3a82231cfc2, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 荷兰(TG:@tccjd), server: 5d0319t.nl7.h1clayd.click, port: 443, client-fingerprint: chrome, encryption: none, network: tcp, reality-opts: {public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs, short-id: "361d0dd59c70516f"}, servername: 5d0319t.nl7.h1clayd.click, tls: true, type: vless, udp: true, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 荷兰(TG:@tccjd) 2, server: 109.66.98.46, port: 443, client-fingerprint: chrome, encryption: none, grpc-opts: {grpc-service-name: 5b79e8a94241}, network: grpc, reality-opts: {public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE, short-id: "50a749f0eccb628c"}, servername: 15b171g.nl7.h1clayd.click, tls: true, type: vless, udp: true, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 芬兰(TG:@tccjd), server: 164.5.225.144, port: 443, client-fingerprint: chrome, encryption: none, network: tcp, reality-opts: {public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY, short-id: "e1fe01eaac657173"}, servername: 55661dt.nl9.hopnode.icu, tls: true, type: vless, udp: true, uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 德国(TG:@tccjd), server: 179.253.160.51, port: 8443, client-fingerprint: edge, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE, short-id: "d81829213f791f06"}, servername: nl20.zelviroi.org, tls: true, type: vless, udp: true, uuid: 5cddd303-5908-4838-b90f-edc5044ff969, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 以色列(TG:@tccjd), server: 5d0319t.nl7.h1clayd.click, port: 443, client-fingerprint: firefox, encryption: none, network: tcp, reality-opts: {public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs, short-id: "361d0dd59c70516f"}, servername: 5d0319t.nl7.h1clayd.click, tls: true, type: vless, udp: true, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 美国(TG:@tccjd) 4, server: 104.17.129.181, port: 8443, client-fingerprint: chrome, encryption: none, network: ws, servername: lfk45ky1.zibayeman.com, tls: true, type: vless, udp: true, uuid: 75689fde-9424-4005-aece-5718bb202b8a, ws-opts: {headers: {Host: lfk45ky1.zibayeman.com, User-Agent: "Mozilla/5.0 (Linux; Android 6.0.1; SM-J700M Build/MMB29K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36"}, path: /}, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 美国(TG:@tccjd) 5, server: 104.17.154.189, port: 8443, client-fingerprint: chrome, encryption: none, network: ws, servername: lfk45ky1.zibayeman.com, tls: true, type: vless, udp: true, uuid: 75689fde-9424-4005-aece-5718bb202b8a, ws-opts: {headers: {Host: lfk45ky1.zibayeman.com, User-Agent: "Mozilla/5.0 (Windows NT 5.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.87 Safari/537.36"}, path: /}, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 瑞典(TG:@tccjd), server: 144.31.179.135, port: 2053, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y, short-id: "cc981b746a300649"}, servername: www.samsung.com, tls: true, type: vless, udp: true, uuid: 3be8be9d-5afc-481b-966f-ab683914ce59, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 美国(TG:@tccjd) 6, server: 104.17.150.245, port: 8443, client-fingerprint: chrome, encryption: none, network: ws, servername: lfk45ky1.zibayeman.com, tls: true, type: vless, udp: true, uuid: 75689fde-9424-4005-aece-5718bb202b8a, ws-opts: {headers: {Host: lfk45ky1.zibayeman.com, User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/67.0.3396.99 Safari/537.36"}, path: /}, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 美国(TG:@tccjd) 7, server: 104.17.156.182, port: 8443, client-fingerprint: chrome, encryption: none, network: ws, servername: lfk45ky1.zibayeman.com, tls: true, type: vless, udp: true, uuid: 75689fde-9424-4005-aece-5718bb202b8a, ws-opts: {headers: {Host: lfk45ky1.zibayeman.com, User-Agent: "Mozilla/5.0 (Linux; Android 5.1; HUAWEI CUN-L22 Build/HUAWEICUN-L22; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/62.0.3202.84 Mobile Safari/537.36"}, path: /}, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 美国(TG:@tccjd) 8, server: 104.17.157.68, port: 8443, client-fingerprint: chrome, encryption: none, network: ws, servername: lfk45ky1.zibayeman.com, tls: true, type: vless, udp: true, uuid: 75689fde-9424-4005-aece-5718bb202b8a, ws-opts: {headers: {Host: lfk45ky1.zibayeman.com, User-Agent: "Mozilla/5.0 (Linux; Android 7.1.1; CPH1723 Build/N6F26Q) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.98 Mobile Safari/537.36"}, path: /}, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 德国(TG:@tccjd) 2, server: 170.62.194.103, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A, short-id: "eb3f70d5c2adb308"}, servername: anytype.io, tls: true, type: vless, udp: true, uuid: e9a26cdb-9557-4575-971b-49ce16f905ac, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 美国(TG:@tccjd) 9, server: 104.17.148.89, port: 8443, client-fingerprint: chrome, encryption: none, network: ws, servername: lfk45ky1.zibayeman.com, tls: true, type: vless, udp: true, uuid: 75689fde-9424-4005-aece-5718bb202b8a, ws-opts: {headers: {Host: lfk45ky1.zibayeman.com, User-Agent: "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.87 Safari/537.36"}, path: /}, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 德国(TG:@tccjd) 3, server: 170.62.194.101, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A, short-id: "eb3f70d5c2adb308"}, servername: anytype.io, tls: true, type: vless, udp: true, uuid: e9a26cdb-9557-4575-971b-49ce16f905ac, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 美国(TG:@tccjd) 10, server: 172.67.74.177, port: 8443, client-fingerprint: chrome, encryption: none, network: ws, servername: lfk45ky1.zibayeman.com, tls: true, type: vless, udp: true, uuid: 75689fde-9424-4005-aece-5718bb202b8a, ws-opts: {headers: {Host: lfk45ky1.zibayeman.com, User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/66.0.3359.181 Safari/537.36"}, path: /}, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: (TG:@tccjd) 以色列, server: 15b171g.nl7.h1clayd.click, port: 443, client-fingerprint: firefox, encryption: none, grpc-opts: {grpc-service-name: 5b79e8a94241}, network: grpc, reality-opts: {public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE, short-id: "50a749f0eccb628c"}, servername: 15b171g.nl7.h1clayd.click, tls: true, type: vless, udp: true, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: (TG:@tccjd) 以色列 2, server: 5d0319t.nl7.h1clayd.click, port: 443, client-fingerprint: chrome, encryption: none, network: tcp, reality-opts: {public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs, short-id: "361d0dd59c70516f"}, servername: 5d0319t.nl7.h1clayd.click, tls: true, type: vless, udp: true, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: (TG:@tccjd) 以色列 3, server: 15b171g.nl7.h1clayd.click, port: 443, client-fingerprint: chrome, encryption: none, grpc-opts: {grpc-service-name: 5b79e8a94241}, network: grpc, reality-opts: {public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE, short-id: "50a749f0eccb628c"}, servername: 15b171g.nl7.h1clayd.click, tls: true, type: vless, udp: true, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: (TG:@tccjd) 美国 4, server: 170.62.194.101, port: 443, client-fingerprint: firefox, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A, short-id: "eb3f70d5c2adb308"}, servername: anytype.io, tls: true, type: vless, udp: true, uuid: e9a26cdb-9557-4575-971b-49ce16f905ac, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: (TG:@tccjd) 美国 5, server: 170.62.194.102, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A, short-id: "eb3f70d5c2adb308"}, servername: anytype.io, tls: true, type: vless, udp: true, uuid: e9a26cdb-9557-4575-971b-49ce16f905ac, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: (TG:@tccjd) 土耳其, server: 185.113.10.135, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: HPNJqCfsKAcp4uaZaAXmV6OGcPTWZkhm6vWxHFVXiB4, short-id: "58"}, servername: youtubekids.com, tls: true, type: vless, udp: true, uuid: 427a9f06-9dfa-44e7-962e-30619ca8feae, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: (TG:@tccjd)美国 2, server: 170.62.194.102, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A, short-id: "eb3f70d5c2adb308"}, servername: anytype.io, tls: true, type: vless, udp: true, uuid: e9a26cdb-9557-4575-971b-49ce16f905ac, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: (TG:@tccjd) 美国 6, server: 170.62.194.101, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A, short-id: "eb3f70d5c2adb308"}, servername: anytype.io, tls: true, type: vless, udp: true, uuid: e9a26cdb-9557-4575-971b-49ce16f905ac, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: (TG:@tccjd) 美国 7, server: 170.62.194.101, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A, short-id: "eb3f70d5c2adb308"}, servername: anytype.io, tls: true, type: vless, udp: true, uuid: e9a26cdb-9557-4575-971b-49ce16f905ac, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: (TG:@tccjd)美国 3, server: 170.62.194.104, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A, short-id: "eb3f70d5c2adb308"}, servername: anytype.io, tls: true, type: vless, udp: true, uuid: e9a26cdb-9557-4575-971b-49ce16f905ac, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: (TG:@tccjd) 美国 8, server: 144.31.7.224, port: 443, client-fingerprint: edge, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: R71YG8y0w8n6AjvageZ8rALhLsHqYsfWvIWZgjKgGQg, short-id: "4ea7e74904da4c0f"}, servername: fin5.starmy.store, tls: true, type: vless, udp: true, uuid: 9e5ca0ff-2d8d-139b-9e4f-c3a82231cfc2, xudp: true, skip-cert-verify: true, tfo: false}
-  - {name: 🇯🇵 日本 | JPN, server: f01.fzvip1.com, port: 27175, client-fingerprint: chrome, network: tcp, password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4, skip-cert-verify: true, sni: www.biliimg.com, type: trojan, udp: true, tfo: false}
-  - {name: 日本 (TG:@tccjd), server: sclass-c2.catcat321.com, port: 20003, client-fingerprint: chrome, network: tcp, password: ca71cf46-cebd-42f1-8c1f-42f60dac6246, skip-cert-verify: true, sni: hk.catxstar.com, type: trojan, udp: true, tfo: false}
+  - {name: 🇸🇬 新加坡 | SGP, server: cf.090227.xyz, port: 8443, client-fingerprint: chrome, encryption: none, network: ws, servername: liusuyan.cc.cd, tls: true, type: vless, udp: true, uuid: 889fa37f-6bce-4674-8a49-1cc435e11de7, ws-opts: {headers: {Host: liusuyan.cc.cd, User-Agent: "Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36"}, path: /proxyip=ProxyIP.SG.CMLiussss.Net}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇺🇸 美国 | USA, server: 137.175.6.37, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU, short-id: "757dc37bbfc27a79"}, servername: www.apple.com, tls: true, type: vless, udp: true, uuid: 0a034113-6615-4dd2-bdd0-03b4624bf3d3, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇺🇸 美国 | USA 2, server: 137.175.6.37, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU, short-id: "757dc37bbfc27a79"}, servername: www.apple.com, tls: true, type: vless, udp: true, uuid: 33a6a8db-3e3d-4b9c-8a3a-6f2048d432fe, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇺🇸 美国 | USA 3, server: 172.66.0.172, port: 2083, client-fingerprint: chrome, encryption: none, network: ws, servername: wk1.f1w.de5.net, tls: true, type: vless, udp: true, uuid: d342d11e-d424-4583-b36e-524ab1f0afa4, ws-opts: {headers: {Host: wk1.f1w.de5.net, User-Agent: "Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36"}, path: /}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇺🇸 美国 | USA 4, server: 104.21.46.87, port: 443, alpn: [h3], client-fingerprint: chrome, encryption: none, network: ws, servername: lunex.zonexbest.xyz, tls: true, type: vless, udp: true, uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267, ws-opts: {headers: {Host: lunex.zonexbest.xyz, User-Agent: "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.111 Safari/537.36 MVisionPlayer/1.0.0.0"}, path: /Lunex}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇩🇪 德国 | DEU, server: de2.lalibobi.online, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE, short-id: "569eb4ca6edbd45f"}, servername: rheinmode.rtxownerez.com, tls: true, type: vless, udp: true, uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇦🇱 AL_44, server: f96eb7fd66d4.salzivo.ir, port: 5549, encryption: none, network: tcp, type: vless, udp: true, uuid: da0aefed-1166-4013-b855-8f3ff16729ca, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇬🇧 英国 | GBR, server: 60ff28x.uk1.hopnode.icu, port: 443, client-fingerprint: chrome, encryption: none, network: xhttp, reality-opts: {public-key: EM3TFxHQDvtfqGvIu6kb2wbeS80v3Q3lPbWumxcy4Tw, short-id: "dca16da5e86cdf99"}, servername: 60ff28x.uk1.hopnode.icu, tls: true, type: vless, udp: true, uuid: 7a9f0a33-72d4-4aa9-9bf2-d1f7698600bd, xhttp-opts: {path: /}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇺🇸 美国 | USA 5, server: 172.67.154.117, port: 2053, client-fingerprint: chrome, encryption: none, network: ws, servername: shshjsidi.pages.dev, tls: true, type: vless, udp: true, uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce, ws-opts: {headers: {Host: shshjsidi.pages.dev, User-Agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_13_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36"}, path: /}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇺🇸 美国 | USA 6, server: 172.67.251.227, port: 443, client-fingerprint: chrome, encryption: none, network: ws, servername: shshjsidi.pages.dev, tls: true, type: vless, udp: true, uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce, ws-opts: {headers: {Host: shshjsidi.pages.dev, User-Agent: "Mozilla/5.0 (X11; Datanyze; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/65.0.3325.181 Safari/537.36"}, path: /}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇺🇸 美国 | USA 7, server: 172.67.69.152, port: 443, client-fingerprint: chrome, encryption: none, network: ws, servername: vltj.qzz.io, tls: true, type: vless, udp: true, uuid: 506e4a91-1d05-5683-b84c-2113f673cb19, ws-opts: {headers: {Host: vltj.qzz.io, User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36"}, path: /id-pusat}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇮🇹 意大利 | ITA, server: 185.164.175.33, port: 11371, alpn: [""], alterId: "0", cipher: auto, network: tcp, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
+  - {name: 🇺🇸 美国 | USA 8, server: 162.159.152.4, port: 443, client-fingerprint: chrome, encryption: none, network: ws, servername: rAyAn-007.mAxImA.DpDnS.OrG, tls: true, type: vless, udp: true, uuid: f2a73750-3087-48ff-a763-1348c15dce68, ws-opts: {headers: {Host: rAyAn-007.mAxImA.DpDnS.OrG, User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36"}, path: /fp=chrome}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇰🇷 韩国 | KOR, server: 4dc0acg.de3.brisbyne.shop, port: 443, client-fingerprint: firefox, encryption: none, grpc-opts: {grpc-service-name: ""}, network: grpc, reality-opts: {public-key: YNGpL-1SzV3163AjZFtvTP9e6TGyVtxlLQ8i4eouYBM, short-id: "c0845270f1c8c575"}, servername: 4dc0acg.de3.brisbyne.shop, tls: true, type: vless, udp: true, uuid: 7c60796c-3790-41ef-b415-b54857b96df2, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇩🇪 德国 | DEU 2, server: r7.pythonmakemigreat.wiki, port: 8443, client-fingerprint: safari, encryption: none, network: xhttp, reality-opts: {public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI, short-id: "40a4b9403abe554c"}, servername: cdn.study.golangwikito.cfd, tls: true, type: vless, udp: true, uuid: f8d52ece-fad4-478d-875d-df6eed3befa7, xhttp-opts: {path: /}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇫🇷 法国 | FRA, server: 193.148.253.228, port: 443, alpn: [h2, http/1.1], client-fingerprint: chrome, encryption: none, network: xhttp, servername: mama2a.baklajann.ru, tls: true, type: vless, udp: true, uuid: 276cd6d9-d314-48b4-9834-eefb0b7b585f, xhttp-opts: {path: /}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇺🇸 美国 | USA 9, server: 38.86.135.127, port: 52014, client-fingerprint: random, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s, short-id: "d4b7e8c1a9f2b3e5"}, servername: cloudflare.com, tls: true, type: vless, udp: true, uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇩🇪 德国 | DEU 3, server: 157.173.18.91, port: 443, client-fingerprint: firefox, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE, short-id: "569eb4ca6edbd45f"}, servername: rheinmode.rtxownerez.com, tls: true, type: vless, udp: true, uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇩🇪 德国 | DEU 4, server: img.lumenassets.top, port: 443, alpn: [h2, http/1.1], client-fingerprint: firefox, encryption: none, network: xhttp, servername: img.lumenassets.top, tls: true, type: vless, udp: true, uuid: ce93f248-c943-497e-800d-670bdaf40366, xhttp-opts: {path: /}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇩🇪 德国 | DEU 5, server: grs3.camellora1.ir, port: 80, encryption: none, network: tcp, type: vless, udp: true, uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇳🇱 荷兰 | NLD, server: 72.56.4.84, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: Im1i3eUtm7uDxUOA0rNWef9bILxsBvK_ElfejZTpQW0, short-id: ""}, servername: absolute-disaster.org, tls: true, type: vless, udp: true, uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇮🇹 意大利 | ITA 2, server: bl2-mwscloud.msemse.ru, port: 443, client-fingerprint: firefox, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: 0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4, short-id: "165392389d994467"}, servername: bl2-mwscloud.msemse.ru, tls: true, type: vless, udp: true, uuid: 06285b43-b428-4512-9e49-715154406d4a, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇩🇪 德国 | DEU 6, server: banana.waldron.ir, port: 8080, encryption: none, network: ws, type: vless, udp: true, uuid: 357b8e71-d117-47f0-8ce6-c40b0d82fa1f, ws-opts: {headers: {Host: Gt646Apxada0ZDI6C.zelmiko.ir, User-Agent: "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.143 Safari/537.36"}, path: /}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇧🇬 保加利亚 | BGR, server: 185.72.146.239, port: 443, client-fingerprint: firefox, encryption: none, network: xhttp, servername: api-bl.data-media-social.org, tls: true, type: vless, udp: true, uuid: d50399b4-6a8b-4487-8fff-3fe4b95147fd, xhttp-opts: {path: /}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇩🇪 德国 | DEU 7, server: r8.pythonmakemigreat.wiki, port: 443, client-fingerprint: firefox, encryption: none, network: xhttp, reality-opts: {public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI, short-id: ""}, servername: cdn.study.golangwikito.cfd, tls: true, type: vless, udp: true, uuid: f8d52ece-fad4-478d-875d-df6eed3befa7, xhttp-opts: {path: /}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇪🇸 西班牙 | ESP, server: es1.efv.me, port: 443, client-fingerprint: chrome, encryption: none, network: xhttp, servername: es1.efv.me, tls: true, type: vless, udp: true, uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9, xhttp-opts: {path: /}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 🇩🇪 德国 | DEU 8, server: 47.245.170.249, port: 443, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, type: ss, udp: true, tfo: false}
+  - {name: 🇸🇪 瑞典 | SWE, server: ttse.sublinkplas.ir, port: 37703, alpn: [""], alterId: "0", cipher: auto, network: tcp, skip-cert-verify: false, tls: false, type: vmess, udp: true, uuid: 4cfde5b5-6548-4801-b6a1-b7b4b1059185, xudp: true, tfo: false}
+  - {name: 🇩🇪 德国 | DEU 9, server: 47.87.178.216, port: 443, cipher: 2022-blake3-chacha20-poly1305, password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=, type: ss, udp: true, tfo: false}
+  - {name: 🇩🇪 德国 | DEU 10, server: 47.87.179.3, port: 443, cipher: 2022-blake3-chacha20-poly1305, password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=, type: ss, udp: true, tfo: false}
+  - {name: 🇩🇪 德国 | DEU 11, server: 47.245.174.186, port: 443, cipher: 2022-blake3-chacha20-poly1305, password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, type: ss, udp: true, tfo: false}
+  - {name: 🇩🇪 德国 | DEU 12, server: 47.87.184.200, port: 443, cipher: 2022-blake3-chacha20-poly1305, password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=, type: ss, udp: true, tfo: false}
+  - {name: 日本(TG:@tccjd), server: jp1.spread-dev.com, port: 9443, alpn: [""], alterId: "0", cipher: auto, network: ws, servername: jp1.spread-dev.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 67e61483-73a1-404f-b52a-0879985e92a5, ws-opts: {headers: {Host: jp1.spread-dev.com}, path: /18dbbfa4a/}, xudp: true, tfo: false}
+  - {name: 美国(TG:@tccjd), server: 173.232.201.35, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 2, server: 48.102.40.143, port: 13496, client-fingerprint: chrome, encryption: none, network: tcp, reality-opts: {public-key: x1HbToy2KZgDNNJVgQZcPue_pOMYbDAwsbzzugHisyU, short-id: "6649ac88"}, servername: www.cloudflare.com, tls: true, type: vless, udp: true, uuid: 4e291c34-0645-4d87-bcd5-65e87a3c9e66, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 乌克兰(TG:@tccjd), server: 185.164.175.80, port: 1270, alpn: [""], alterId: "0", cipher: auto, network: tcp, servername: xmfhlpy.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 5c040f1d-45db-43bd-8d46-e4950e433735, xudp: true, tfo: false}
+  - {name: 德国(TG:@tccjd), server: 188.40.20.154, port: 443, alpn: [""], alterId: "0", cipher: auto, network: tcp, skip-cert-verify: false, tls: false, type: vmess, udp: true, uuid: e265efc4-9000-4167-9641-151bf3876f2d, xudp: true, tfo: false}
+  - {name: 中国(TG:@tccjd), server: 124.220.176.85, port: 18888, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: KbakJaLyzaa20yog2wkWcVgQFfV8o8s3eP9kNKeQihM, short-id: ""}, servername: www.amd.com, tls: true, type: vless, udp: true, uuid: 0658f6fa-4d2c-4487-b331-9a8167f061ae, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 芬兰(TG:@tccjd), server: s.vnexjet.ir, port: 9443, client-fingerprint: chrome, encryption: none, network: tcp, servername: s.vnexjet.ir, tls: true, type: vless, udp: true, uuid: VnexVpn, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 瑞典(TG:@tccjd), server: 143.246.195.157, port: 8448, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI, short-id: "497b9fa9b6050f45"}, servername: www.loopia.se, tls: true, type: vless, udp: true, uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 3, server: 48.102.40.143, port: 35947, client-fingerprint: chrome, encryption: none, network: tcp, reality-opts: {public-key: l4cAcRonDBsZYKfKpJ4Th5ixqtzfWoO-P7zqg05HaQ0, short-id: "d480ba37937d80e2"}, servername: www.cloudflare.com, tls: true, type: vless, udp: true, uuid: 4e291c34-0645-4d87-bcd5-65e87a3c9e66, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 芬兰(TG:@tccjd) 2, server: s.vnexjet.ir, port: 9443, client-fingerprint: chrome, encryption: none, network: tcp, servername: s.vnexjet.ir, tls: true, type: vless, udp: true, uuid: VnexVpn, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 瑞典(TG:@tccjd) 2, server: 143.246.195.157, port: 8448, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI, short-id: "497b9fa9b6050f45"}, servername: www.loopia.se, tls: true, type: vless, udp: true, uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 4, server: 187.54.9.125, port: 8443, client-fingerprint: firefox, encryption: none, network: xhttp, reality-opts: {public-key: b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg, short-id: "1fc0086b06f0c819"}, servername: ro.static-s3.org, tls: true, type: vless, udp: true, uuid: 8045f409-8bee-4719-9ca0-724d851628a3, xhttp-opts: {mode: auto, path: /api, reuse-settings: {c-max-reuse-times: 64-128, h-keep-alive-period: 0, h-max-request-times: 600-900, h-max-reusable-secs: 1800-3000, max-concurrency: 16-32}, x-padding-bytes: 100-1000}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 德国(TG:@tccjd) 2, server: 62.83.199.138, port: 443, client-fingerprint: chrome, encryption: none, network: xhttp, reality-opts: {public-key: R1_k4uaoCT0auR2YIB5doxRb0-BUfjECns4rRkL4qhE, short-id: "e71194d1"}, servername: www.microsoft.com, tls: true, type: vless, udp: true, uuid: 8add9237-2e97-4c64-9939-7603350940e5, xhttp-opts: {mode: auto, path: /5df1dc0183c213a1}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 波兰(TG:@tccjd), server: 151.115.89.11, port: 6658, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM, short-id: "8c01e365"}, servername: utpn.com, tls: true, type: vless, udp: true, uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 波兰(TG:@tccjd) 2, server: 135.126.114.57, port: 9443, client-fingerprint: firefox, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g, short-id: "5df35bd583ca9bb0"}, servername: sirnichki.online, tls: true, type: vless, udp: true, uuid: a5073f2f-980e-4692-9228-2a9b9612641a, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 波兰(TG:@tccjd) 3, server: 151.115.90.20, port: 7362, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM, short-id: "8c01e365"}, servername: sitvh.info, tls: true, type: vless, udp: true, uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 罗马尼亚(TG:@tccjd), server: 81.180.93.162, port: 858, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE, short-id: "b25fad35f7a026d8"}, servername: mobile.telekom.ro, tls: true, type: vless, udp: true, uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 波兰(TG:@tccjd) 4, server: 151.115.96.26, port: 7252, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM, short-id: "8c01e365"}, servername: odiome.biz, tls: true, type: vless, udp: true, uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 波兰(TG:@tccjd) 5, server: 151.115.96.109, port: 7890, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM, short-id: "8c01e365"}, servername: autha.com, tls: true, type: vless, udp: true, uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 波兰(TG:@tccjd) 6, server: 151.115.89.179, port: 7382, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM, short-id: "8c01e365"}, servername: nonhr.info, tls: true, type: vless, udp: true, uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 德国 (TG:@tccjd), server: r7.pythonmakemigreat.wiki, port: 8443, client-fingerprint: edge, encryption: none, network: xhttp, reality-opts: {public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI, short-id: "40a4b9403abe554c"}, servername: cdn.study.golangwikito.cfd, tls: true, type: vless, udp: true, uuid: f8d52ece-fad4-478d-875d-df6eed3befa7, xhttp-opts: {mode: packet-up, path: /, reuse-settings: {max-connections: "3"}, x-padding-bytes: 100-500}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 波兰(TG:@tccjd) 7, server: 135.126.114.57, port: 10443, client-fingerprint: firefox, encryption: none, network: xhttp, reality-opts: {public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g, short-id: "5df35bd583ca9bb0"}, servername: sirnichki.online, tls: true, type: vless, udp: true, uuid: a5073f2f-980e-4692-9228-2a9b9612641a, xhttp-opts: {mode: auto, path: /5c38d3715a329fcb}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 5, server: kx7.pythonmakemigreat.wiki, port: 8443, client-fingerprint: safari, encryption: none, network: xhttp, reality-opts: {public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI, short-id: "40a4b9403abe554c"}, servername: cdn.study.golangwikito.cfd, tls: true, type: vless, udp: true, uuid: f8d52ece-fad4-478d-875d-df6eed3befa7, xhttp-opts: {mode: packet-up, path: /, x-padding-bytes: 100-500}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 6, server: r7.pythonmakemigreat.wiki, port: 8443, client-fingerprint: safari, encryption: none, network: xhttp, reality-opts: {public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI, short-id: "40a4b9403abe554c"}, servername: cdn.study.golangwikito.cfd, tls: true, type: vless, udp: true, uuid: f8d52ece-fad4-478d-875d-df6eed3befa7, xhttp-opts: {host: cdn.study.golangwikito.cfd, mode: packet-up, path: /, x-padding-bytes: 100-500}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 7, server: 137.175.6.37, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU, short-id: "757dc37bbfc27a79"}, servername: www.apple.com, tls: true, type: vless, udp: true, uuid: 33a6a8db-3e3d-4b9c-8a3a-6f2048d432fe, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 荷兰(TG:@tccjd), server: 164.37.224.249, port: 443, client-fingerprint: qq, encryption: none, network: xhttp, reality-opts: {public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0, short-id: "f72d4a2c7cbbacb1"}, servername: 80cb66x.nl13.h1clayd.click, tls: true, type: vless, udp: true, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, xhttp-opts: {host: 80cb66x.nl13.h1clayd.click, mode: auto, path: /d610f026b146}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 意大利(TG:@tccjd), server: 195.63.139.79, port: 8443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: nalACuCZjV1sZx7QOH6yAIDio8mFI0FgVKYQvQHBKS4, short-id: "fb3a5f2d4ca346ed"}, servername: books.blog-forme.ru, tls: true, type: vless, udp: true, uuid: 9acefc01-f649-42f8-a09e-9d62414f140b, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 瑞典(TG:@tccjd) 3, server: 143.246.195.157, port: 8448, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: ipT42Jd5c_HMbbi-x0Qt12BGl2lGfJuZ5Im87DMfNGI, short-id: "497b9fa9b6050f45"}, servername: www.loopia.se, tls: true, type: vless, udp: true, uuid: fd2d497a-8aa5-4786-a0ef-5ac778d249f3, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 8, server: 187.54.11.228, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: Ah92GPz7DePQhzVy1wMpB2i7I-ONOHmFI8tmgs9Bvzw, short-id: "4ed692757445e6ab"}, servername: se01.static-s3.org, tls: true, type: vless, udp: true, uuid: eb2c21bf-ac84-442e-8869-c0f208ef9a4c, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 荷兰(TG:@tccjd) 2, server: 85.10.147.85, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: 0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA, short-id: "7c41e6ab7c162a95"}, servername: vk.ru, tls: true, type: vless, udp: true, uuid: 159f66ab-622a-4760-9b41-3e4b6be8736f, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 荷兰(TG:@tccjd) 3, server: 13.141.36.33, port: 443, client-fingerprint: chrome, encryption: none, network: xhttp, reality-opts: {public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0, short-id: "f72d4a2c7cbbacb1"}, servername: 80cb66x.nl13.h1clayd.click, tls: true, type: vless, udp: true, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, xhttp-opts: {host: 80cb66x.nl13.h1clayd.click, mode: auto, path: /d610f026b146}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 9, server: 132.243.65.220, port: 8443, alpn: [h2, http/1.1], client-fingerprint: chrome, encryption: none, network: xhttp, servername: ee3.relayhub.icu, tls: true, type: vless, udp: true, uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7, xhttp-opts: {mode: packet-up, path: /connect}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 10, server: 48.102.40.143, port: 35947, client-fingerprint: chrome, encryption: none, network: tcp, reality-opts: {public-key: l4cAcRonDBsZYKfKpJ4Th5ixqtzfWoO-P7zqg05HaQ0, short-id: "d480ba37937d80e2"}, servername: www.cloudflare.com, tls: true, type: vless, udp: true, uuid: 4e291c34-0645-4d87-bcd5-65e87a3c9e66, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 波兰(TG:@tccjd) 8, server: 135.126.114.57, port: 10443, client-fingerprint: firefox, encryption: none, network: xhttp, reality-opts: {public-key: WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g, short-id: "5df35bd583ca9bb0"}, servername: sirnichki.online, tls: true, type: vless, udp: true, uuid: a5073f2f-980e-4692-9228-2a9b9612641a, xhttp-opts: {mode: auto, path: /5c38d3715a329fcb}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 俄罗斯(TG:@tccjd), server: 185.132.55.139, port: 443, client-fingerprint: chrome, encryption: none, network: xhttp, servername: 185.132.55.139, tls: true, type: vless, udp: true, uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426, xhttp-opts: {headers: {Accept: "application/vnd.api+json,+application/json,+text/plain,+*/*", Accept-Language: "ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7", Cache-Control: no-cache, Pragma: no-cache}, host: 185.132.55.139, mode: packet-up, path: /api/v4/media/session/poll, reuse-settings: {c-max-reuse-times: 128-256, h-keep-alive-period: 30, h-max-request-times: 600-1000, h-max-reusable-secs: 1800-3600, max-concurrency: 8-16, max-connections: "0"}, seq-key: offset, seq-placement: query, session-key: media_sid, session-placement: path, uplink-data-key: X-Playback-Token, uplink-data-placement: header, uplink-http-method: GET, x-padding-bytes: 48-320, x-padding-key: q, x-padding-method: tokenish, x-padding-obfs-mode: true, x-padding-placement: query}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 11, server: es1.efv.me, port: 443, client-fingerprint: chrome, encryption: none, network: xhttp, servername: es1.efv.me, tls: true, type: vless, udp: true, uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9, xhttp-opts: {host: es1.efv.me, mode: stream-one, path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 荷兰(TG:@tccjd) 4, server: 143.203.216.2, port: 8443, client-fingerprint: qq, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0, short-id: "ddb96e4b4dc953d5"}, servername: max.ru, tls: true, type: vless, udp: true, uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 12, server: 187.54.9.125, port: 8443, client-fingerprint: firefox, encryption: none, network: xhttp, reality-opts: {public-key: b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg, short-id: "1fc0086b06f0c819"}, servername: ro.static-s3.org, tls: true, type: vless, udp: true, uuid: 8045f409-8bee-4719-9ca0-724d851628a3, xhttp-opts: {mode: auto, path: /api, reuse-settings: {c-max-reuse-times: 64-128, h-keep-alive-period: 0, h-max-request-times: 600-900, h-max-reusable-secs: 1800-3000, max-concurrency: 16-32}, x-padding-bytes: 100-1000}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 德国(TG:@tccjd) 3, server: 47.87.179.3, port: 443, cipher: 2022-blake3-chacha20-poly1305, password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=, type: ss, udp: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 13, server: r9.pythonmakemigreat.wiki, port: 8443, client-fingerprint: safari, encryption: none, network: xhttp, reality-opts: {public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI, short-id: ""}, servername: stream.study.golangwikito.cfd, tls: true, type: vless, udp: true, uuid: f8d52ece-fad4-478d-875d-df6eed3befa7, xhttp-opts: {host: stream.study.golangwikito.cfd, mode: packet-up, path: /, x-padding-bytes: 100-500}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 14, server: r8.pythonmakemigreat.wiki, port: 443, client-fingerprint: firefox, encryption: none, network: xhttp, reality-opts: {public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI, short-id: ""}, servername: cdn.study.golangwikito.cfd, tls: true, type: vless, udp: true, uuid: f8d52ece-fad4-478d-875d-df6eed3befa7, xhttp-opts: {mode: packet-up, path: /, x-padding-bytes: 100-500}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 德国(TG:@tccjd) 4, server: 85.239.144.85, port: 8443, client-fingerprint: qq, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: mqJslwUXTgDz6e3pWHGHiZ6PnJpyJML78qIe8ufH_hw, short-id: "4da0173f24cd6ff7"}, servername: max.ru, tls: true, type: vless, udp: true, uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 15, server: 48.102.40.143, port: 13496, client-fingerprint: chrome, encryption: none, network: tcp, reality-opts: {public-key: x1HbToy2KZgDNNJVgQZcPue_pOMYbDAwsbzzugHisyU, short-id: "6649ac88"}, servername: www.cloudflare.com, tls: true, type: vless, udp: true, uuid: 4e291c34-0645-4d87-bcd5-65e87a3c9e66, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 16, server: kx7.pythonmakemigreat.wiki, port: 8443, client-fingerprint: safari, encryption: none, network: xhttp, reality-opts: {public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI, short-id: "40a4b9403abe554c"}, servername: cdn.study.golangwikito.cfd, tls: true, type: vless, udp: true, uuid: f8d52ece-fad4-478d-875d-df6eed3befa7, xhttp-opts: {mode: packet-up, path: /, x-padding-bytes: 100-500}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 17, server: 195.63.139.79, port: 8443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: nalACuCZjV1sZx7QOH6yAIDio8mFI0FgVKYQvQHBKS4, short-id: "fb3a5f2d4ca346ed"}, servername: books.blog-forme.ru, tls: true, type: vless, udp: true, uuid: 9acefc01-f649-42f8-a09e-9d62414f140b, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 18, server: 143.203.216.2, port: 8443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0, short-id: "ddb96e4b4dc953d5"}, servername: max.ru, tls: true, type: vless, udp: true, uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: (TG:@tccjd) 美国, server: 132.243.65.220, port: 8443, alpn: [h2, http/1.1], client-fingerprint: chrome, encryption: none, network: xhttp, servername: ee3.relayhub.icu, tls: true, type: vless, udp: true, uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7, xhttp-opts: {mode: packet-up, path: /connect}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: (TG:@tccjd) 罗马尼亚, server: 89.44.193.52, port: 443, alpn: [""], alterId: "0", cipher: auto, network: ws, servername: zhongya.glnyhlgc.com, skip-cert-verify: false, tls: true, type: vmess, udp: true, uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d, ws-opts: {headers: {Host: zhongya.glnyhlgc.com}, path: /7788/secret}, xudp: true, tfo: false}
+  - {name: (TG:@tccjd) 美国 2, server: 13.141.36.33, port: 443, client-fingerprint: chrome, encryption: none, network: xhttp, reality-opts: {public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0, short-id: "f72d4a2c7cbbacb1"}, servername: 80cb66x.nl13.h1clayd.click, tls: true, type: vless, udp: true, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, xhttp-opts: {host: 80cb66x.nl13.h1clayd.click, mode: auto, path: /d610f026b146}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 19, server: r8.pythonmakemigreat.wiki, port: 443, client-fingerprint: firefox, encryption: none, network: xhttp, reality-opts: {public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI, short-id: ""}, servername: cdn.study.golangwikito.cfd, tls: true, type: vless, udp: true, uuid: f8d52ece-fad4-478d-875d-df6eed3befa7, xhttp-opts: {mode: packet-up, path: /, x-padding-bytes: 100-500}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 德国(TG:@tccjd) 5, server: r7.pythonmakemigreat.wiki, port: 8443, client-fingerprint: edge, encryption: none, network: xhttp, reality-opts: {public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI, short-id: "40a4b9403abe554c"}, servername: cdn.study.golangwikito.cfd, tls: true, type: vless, udp: true, uuid: f8d52ece-fad4-478d-875d-df6eed3befa7, xhttp-opts: {mode: packet-up, path: /, reuse-settings: {max-connections: "3"}, x-padding-bytes: 100-500}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 荷兰(TG:@tccjd) 5, server: 13.141.36.33, port: 443, client-fingerprint: chrome, encryption: none, network: xhttp, reality-opts: {public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0, short-id: "f72d4a2c7cbbacb1"}, servername: 80cb66x.nl13.h1clayd.click, tls: true, type: vless, udp: true, uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839, xhttp-opts: {host: 80cb66x.nl13.h1clayd.click, mode: auto, path: /d610f026b146}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 20, server: 132.243.65.220, port: 8443, alpn: [h2, http/1.1], client-fingerprint: chrome, encryption: none, network: xhttp, servername: ee3.relayhub.icu, tls: true, type: vless, udp: true, uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7, xhttp-opts: {mode: packet-up, path: /connect}, xudp: true, skip-cert-verify: true, tfo: false}
+  - {name: 美国(TG:@tccjd) 21, server: 46.28.70.173, port: 443, client-fingerprint: chrome, encryption: none, flow: xtls-rprx-vision, network: tcp, reality-opts: {public-key: AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY, short-id: "2c15383bd35ced09"}, servername: www.ubuntu.com, tls: true, type: vless, udp: true, uuid: 2a32bb23-ba3c-4c61-a6ae-0a13bea2e347, xudp: true, skip-cert-verify: true, tfo: false}
 proxy-groups:
   - name: 🚀 手动选择
     type: select
     proxies:
       - ♻️ 自动选择
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: ♻️ 自动选择
     type: url-test
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 💬 即时通讯
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
       - 🎯 全球直连
   - name: 🌐 社交媒体
@@ -243,91 +293,105 @@ proxy-groups:
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
       - 🎯 全球直连
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🚀 GitHub
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
       - 🎯 全球直连
   - name: 🤖 ChatGPT
@@ -336,1677 +400,2011 @@ proxy-groups:
       - 🚀 手动选择
       - ♻️ 自动选择
       - 🇸🇬 新加坡节点
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🤖 AI服务
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
       - 🇸🇬 新加坡节点
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🎶 TikTok
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 📹 YouTube
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
       - 🇸🇬 新加坡节点
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🎥 Netflix
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
       - 🇸🇬 新加坡节点
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🎥 DisneyPlus
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
       - 🇸🇬 新加坡节点
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🎥 HBO
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
       - 🇸🇬 新加坡节点
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🎥 PrimeVideo
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
       - 🇸🇬 新加坡节点
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🎥 AppleTV+
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
       - 🇸🇬 新加坡节点
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
       - 🎯 全球直连
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🎥 Emby
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🎻 Spotify
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 📺 Bahamut
     type: select
     proxies:
-      - 🇼🇸 台湾节点
-      - 🇭🇰 香港节点
       - 🚀 手动选择
       - 🎯 全球直连
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🌎 国外媒体
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🛒 国外电商
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 📢 谷歌FCM
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
   - name: 🇬 谷歌服务
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 手动选择
       - ♻️ 自动选择
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 手动选择
       - ♻️ 自动选择
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🎮 游戏平台
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 手动选择
       - ♻️ 自动选择
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🎮 Steam
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 手动选择
       - ♻️ 自动选择
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🚀 测速工具
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 手动选择
       - ♻️ 自动选择
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🐟 漏网之鱼
     type: select
     proxies:
       - 🚀 手动选择
       - ♻️ 自动选择
       - 🎯 全球直连
-      - 🇭🇰 香港节点
       - 🇺🇸 美国节点
       - 🇯🇵 日本节点
       - 🇸🇬 新加坡节点
-      - 🇼🇸 台湾节点
       - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡 | SGP
       - 🇺🇸 美国 | USA
-      - 🇮🇹 意大利 | ITA
       - 🇺🇸 美国 | USA 2
-      - 🇨🇦 加拿大 | CAN
-      - 🇧🇪 比利时 | BEL
-      - 🇳🇱 荷兰 | NLD
-      - 🇩🇪 德国 | DEU
-      - 🇨🇭 瑞士 | CHE
       - 🇺🇸 美国 | USA 3
-      - 🇩🇪 德国 | DEU 2
-      - 🇩🇪 德国 | DEU 3
-      - 英国(TG:@tccjd)
-      - 乌克兰(TG:@tccjd)
-      - 英国(TG:@tccjd) 2
-      - 英国(TG:@tccjd) 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 罗马尼亚(TG:@tccjd)
-      - 丹麦(TG:@tccjd)
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd) 乌克兰
-      - (TG:@tccjd) 英国 2
-      - (TG:@tccjd) 捷克共和国
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 英国 3
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
-      - (TG:@tccjd) 罗马尼亚
-      - (TG:@tccjd) 伊朗
       - 🇺🇸 美国 | USA 4
-      - 🇩🇪 德国 | DEU 4
-      - 🇩🇪 德国 | DEU 5
+      - 🇩🇪 德国 | DEU
+      - 🇦🇱 AL_44
+      - 🇬🇧 英国 | GBR
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
-      - 🇨🇦 加拿大 | CAN 2
+      - 🇺🇸 美国 | USA 7
+      - 🇮🇹 意大利 | ITA
+      - 🇺🇸 美国 | USA 8
+      - 🇰🇷 韩国 | KOR
+      - 🇩🇪 德国 | DEU 2
       - 🇫🇷 法国 | FRA
+      - 🇺🇸 美国 | USA 9
+      - 🇩🇪 德国 | DEU 3
+      - 🇩🇪 德国 | DEU 4
+      - 🇩🇪 德国 | DEU 5
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA 2
       - 🇩🇪 德国 | DEU 6
-      - 荷兰(TG:@tccjd)
-      - 荷兰(TG:@tccjd) 2
-      - 芬兰(TG:@tccjd)
+      - 🇧🇬 保加利亚 | BGR
+      - 🇩🇪 德国 | DEU 7
+      - 🇪🇸 西班牙 | ESP
+      - 🇩🇪 德国 | DEU 8
+      - 🇸🇪 瑞典 | SWE
+      - 🇩🇪 德国 | DEU 9
+      - 🇩🇪 德国 | DEU 10
+      - 🇩🇪 德国 | DEU 11
+      - 🇩🇪 德国 | DEU 12
+      - 日本(TG:@tccjd)
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 乌克兰(TG:@tccjd)
       - 德国(TG:@tccjd)
-      - 以色列(TG:@tccjd)
-      - 美国(TG:@tccjd) 4
-      - 美国(TG:@tccjd) 5
+      - 中国(TG:@tccjd)
+      - 芬兰(TG:@tccjd)
       - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) 3
+      - 芬兰(TG:@tccjd) 2
+      - 瑞典(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 4
+      - 德国(TG:@tccjd) 2
+      - 波兰(TG:@tccjd)
+      - 波兰(TG:@tccjd) 2
+      - 波兰(TG:@tccjd) 3
+      - 罗马尼亚(TG:@tccjd)
+      - 波兰(TG:@tccjd) 4
+      - 波兰(TG:@tccjd) 5
+      - 波兰(TG:@tccjd) 6
+      - 德国 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 7
+      - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
       - 美国(TG:@tccjd) 7
+      - 荷兰(TG:@tccjd)
+      - 意大利(TG:@tccjd)
+      - 瑞典(TG:@tccjd) 3
       - 美国(TG:@tccjd) 8
-      - 德国(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 2
+      - 荷兰(TG:@tccjd) 3
       - 美国(TG:@tccjd) 9
-      - 德国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 以色列
-      - (TG:@tccjd) 以色列 2
-      - (TG:@tccjd) 以色列 3
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 波兰(TG:@tccjd) 8
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) 11
+      - 荷兰(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 12
+      - 德国(TG:@tccjd) 3
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 德国(TG:@tccjd) 4
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 罗马尼亚
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 德国(TG:@tccjd) 5
+      - 荷兰(TG:@tccjd) 5
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🔀 非标端口
     type: select
     proxies:
@@ -2018,7 +2416,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
     proxies:
-      - DIRECT
+      - REJECT
   - name: 🇺🇸 美国节点
     type: url-test
     url: https://www.gstatic.com/generate_204
@@ -2028,16 +2426,15 @@ proxy-groups:
       - 🇺🇸 美国 | USA
       - 🇺🇸 美国 | USA 2
       - 🇺🇸 美国 | USA 3
-      - 美国(TG:@tccjd)
-      - 美国(TG:@tccjd) 2
-      - 美国(TG:@tccjd) 3
-      - (TG:@tccjd) 美国
-      - (TG:@tccjd) 美国 2
-      - (TG:@tccjd)美国
-      - (TG:@tccjd) 美国 3
       - 🇺🇸 美国 | USA 4
       - 🇺🇸 美国 | USA 5
       - 🇺🇸 美国 | USA 6
+      - 🇺🇸 美国 | USA 7
+      - 🇺🇸 美国 | USA 8
+      - 🇺🇸 美国 | USA 9
+      - 美国(TG:@tccjd)
+      - 美国(TG:@tccjd) 2
+      - 美国(TG:@tccjd) 3
       - 美国(TG:@tccjd) 4
       - 美国(TG:@tccjd) 5
       - 美国(TG:@tccjd) 6
@@ -2045,42 +2442,47 @@ proxy-groups:
       - 美国(TG:@tccjd) 8
       - 美国(TG:@tccjd) 9
       - 美国(TG:@tccjd) 10
-      - (TG:@tccjd) 美国 4
-      - (TG:@tccjd) 美国 5
-      - (TG:@tccjd)美国 2
-      - (TG:@tccjd) 美国 6
-      - (TG:@tccjd) 美国 7
-      - (TG:@tccjd)美国 3
-      - (TG:@tccjd) 美国 8
+      - 美国(TG:@tccjd) 11
+      - 美国(TG:@tccjd) 12
+      - 美国(TG:@tccjd) 13
+      - 美国(TG:@tccjd) 14
+      - 美国(TG:@tccjd) 15
+      - 美国(TG:@tccjd) 16
+      - 美国(TG:@tccjd) 17
+      - 美国(TG:@tccjd) 18
+      - (TG:@tccjd) 美国
+      - (TG:@tccjd) 美国 2
+      - 美国(TG:@tccjd) 19
+      - 美国(TG:@tccjd) 20
+      - 美国(TG:@tccjd) 21
   - name: 🇯🇵 日本节点
     type: url-test
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - 🇯🇵 日本 | JPN
-      - 日本 (TG:@tccjd)
+      - 日本(TG:@tccjd)
   - name: 🇸🇬 新加坡节点
     type: url-test
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - DIRECT
+      - 🇸🇬 新加坡 | SGP
   - name: 🇼🇸 台湾节点
     type: url-test
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - DIRECT
+      - REJECT
   - name: 🇰🇷 韩国节点
     type: url-test
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
     proxies:
-      - DIRECT
+      - 🇰🇷 韩国 | KOR
   - name: 🎯 全球直连
     type: select
     url: https://www.gstatic.com/generate_204
@@ -2099,15 +2501,16 @@ rules:
   - GEOSITE,category-game-platforms-download,🎯 全球直连
   - GEOSITE,category-public-tracker,🎯 全球直连
   - GEOSITE,category-communication,💬 即时通讯
-  - GEOSITE,category-social-media-!cn,🌐 社交媒体
   - GEOSITE,openai,🤖 ChatGPT
   - GEOSITE,category-ai-!cn,🤖 AI服务
+  - GEOSITE,category-social-media-!cn,🌐 社交媒体
   - GEOSITE,github,🚀 GitHub
   - GEOSITE,category-speedtest,🚀 测速工具
   - GEOSITE,steam,🎮 Steam
   - GEOSITE,youtube,📹 YouTube
   - GEOSITE,apple-tvplus,🎥 AppleTV+
   - GEOSITE,apple,🍎 苹果服务
+  - GEOSITE,category-games,🎮 游戏平台
   - GEOSITE,microsoft,Ⓜ️ 微软服务
   - GEOSITE,googlefcm,📢 谷歌FCM
   - GEOSITE,google,🇬 谷歌服务
@@ -2119,7 +2522,6 @@ rules:
   - GEOSITE,category-emby,🎥 Emby
   - GEOSITE,spotify,🎻 Spotify
   - GEOSITE,bahamut,📺 Bahamut
-  - GEOSITE,category-games,🎮 游戏平台
   - GEOSITE,category-entertainment,🌎 国外媒体
   - GEOSITE,category-ecommerce,🛒 国外电商
   - GEOSITE,gfw,🚀 手动选择
